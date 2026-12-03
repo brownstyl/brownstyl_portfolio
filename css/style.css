@@ -49,6 +49,54 @@ nav a{
     gap: 48px;
     min-height: 80vh;
     padding: 40px 0;
-    
+
 }
+
+.hero-content {
+    flex: 3;
+
+}
+
+.hero-image{
+    flex: 2;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid #72d5b0;
+    display: block;
+    margin: 0 auto;
+}
+
+.hero-content h1{
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.hero-content h2{
+    font-size: 22px;
+    color: #72d5b0;
+}
+
+.hero-content p{
+    color: #a5adb7;
+    margin: 16px 0;
+}
+
+.hero-content a{
+    display: inline-block;
+    background-color: #72d5b0;
+    color: #101316;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 16px;
+}
+
+
 
