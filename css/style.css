@@ -63,7 +63,6 @@
 
 html {
     scroll-behavior: smooth;
-    scrollbar-gutter: stable;
 }
 
 body {
@@ -861,9 +860,22 @@ main > section > h2::after {
 }
 
 #projects .stack {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
     color: var(--muted);
     font-size: 0.85rem;
     line-height: 1.5;
+}
+
+.pending-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    animation: pulse 1.4s ease-in-out infinite;
 }
 
 #projects .stack strong {
@@ -919,6 +931,211 @@ main > section > h2::after {
     border-radius: 50%;
     background-color: var(--accent);
     opacity: 0.6;
+}
+
+/* ---------- Project proof ---------- */
+
+.project-proof {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 8px;
+    min-width: 0;
+}
+
+.proof-card--wide {
+    grid-column: 1 / -1;
+}
+
+.proof-card--compact {
+    align-self: start;
+    padding: 20px;
+}
+
+.proof-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 26px;
+    scroll-margin-top: 90px;
+    min-width: 0;
+}
+
+.proof-label {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.proof-card h3 {
+    font-size: 1.35rem;
+    letter-spacing: -0.01em;
+    margin: 6px 0 8px;
+}
+
+.proof-intro {
+    max-width: 80ch;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.proof-note {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.diagram-scroll {
+    margin-top: 20px;
+    padding-bottom: 6px;
+    overflow-x: auto;
+}
+
+.architecture {
+    display: block;
+    width: 100%;
+    min-width: 760px;
+    height: auto;
+}
+
+.diagram-node rect {
+    fill: var(--surface-2);
+    stroke: var(--border);
+    stroke-width: 1;
+}
+
+.diagram-title {
+    fill: var(--text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.diagram-sub {
+    fill: var(--muted);
+    font-family: var(--font-body);
+    font-size: 12px;
+}
+
+.diagram-arrow {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+}
+
+.diagram-dashed {
+    stroke-dasharray: 6 6;
+}
+
+.diagram-label {
+    fill: var(--muted);
+    font-family: var(--font-body);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+#diagram-arrow path {
+    fill: var(--accent);
+}
+
+.sandbox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 22px;
+}
+
+.sandbox-label {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.sms {
+    max-width: 80%;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    font-size: 0.9rem;
+}
+
+.sms-meta {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--muted);
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sms-in {
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    background-color: var(--surface-2);
+}
+
+.sms-out {
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+    background-color: var(--accent-soft);
+}
+
+/* ASCII output */
+.terminal {
+    margin-top: 20px;
+    overflow: hidden;
+    border: 1px solid #26323a;
+    border-radius: 12px;
+    background-color: #0a0e11;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+}
+
+.terminal-bar {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 14px;
+    background-color: #111820;
+    border-bottom: 1px solid #1e2a33;
+}
+
+.terminal-bar span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ff5f56;
+}
+
+.terminal-bar span:nth-child(2) {
+    background-color: #ffbd2e;
+}
+
+.terminal-bar span:nth-child(3) {
+    background-color: #27c93f;
+}
+
+.terminal-bar em {
+    margin-left: 8px;
+    color: #7d8b96;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.75rem;
+    font-style: normal;
+}
+
+.ascii-output {
+    margin: 0;
+    padding: 16px 18px;
+    overflow-x: auto;
+    color: #c9d4dc;
+    font: 0.76rem/1.35 Consolas, "Courier New", monospace;
+    white-space: pre;
 }
 
 code {
@@ -1014,6 +1231,12 @@ footer a:hover {
 
 /* ---------- Responsive ---------- */
 
+@media (min-width: 769px) {
+    html {
+        scrollbar-gutter: stable;
+    }
+}
+
 @media (max-width: 768px) {
     body {
         background-attachment: scroll;
@@ -1097,6 +1320,10 @@ footer a:hover {
     }
 
     #projects {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-proof {
         grid-template-columns: 1fr;
     }
 
