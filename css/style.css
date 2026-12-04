@@ -345,15 +345,6 @@ main > section {
     scroll-margin-top: 88px;
 }
 
-.section-label {
-    color: var(--accent);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-}
-
 main > section > h2 {
     font-size: clamp(1.8rem, 3vw, 2.4rem);
     letter-spacing: -0.03em;
@@ -807,7 +798,6 @@ main > section > h2::after {
 }
 
 #projects > h2,
-#projects > .section-label,
 #projects > .section-intro {
     grid-column: 1 / -1;
 }
