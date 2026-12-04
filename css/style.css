@@ -695,6 +695,13 @@ main > section > h2::after {
     gap: 8px;
 }
 
+.skill-note {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
 .skill-group li {
     display: inline-flex;
     align-items: center;
