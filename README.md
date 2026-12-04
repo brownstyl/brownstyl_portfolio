@@ -50,9 +50,9 @@ Both the hero and contact section link to that path.
 ## Projects
 
 - [Offline AI (SMS Query)](https://github.com/brownstyl/offline_ai) — Go gateway + Python engine for SMS question answering
-- [Association Logs](https://github.com/brownstyl/association_logs) — association record management (in development)
-- [Grievance](https://github.com/brownstyl/grievance) — grievance reporting and tracking (in development)
-- [Campus Flow](https://github.com/beze-123/campusflow) — Python CLI ticket manager (group project, contributor)
+- [Association Log (MeetingRecord)](https://github.com/brownstyl/association_logs) — meeting records for Nigerian associations (in development)
+- [Grievance (Still With Me)](https://github.com/brownstyl/grievance) — grief-support application (in development)
+- [CampusFlow](https://github.com/beze-123/campusflow) — Python CLI ticket manager (group project, contributor)
 - [ASCII Art](https://github.com/brownstyl/ascii-art) — Go CLI banner renderer
 - [Go-Reloaded](https://github.com/brownstyl/go-reloaded) — Go CLI text sanitizer
 
