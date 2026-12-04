@@ -3,144 +3,477 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel Odeh Onyedikachi">
     <title>Brownstyl | AI & Backend Developer</title>
+    <meta name="description" content="Portfolio of Gabriel Odeh Onyedikachi — aspiring AI and backend engineer building Go and Python projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Brownstyl | AI &amp; Backend Developer">
+    <meta property="og:description" content="Portfolio of Gabriel Odeh Onyedikachi — aspiring AI and backend engineer building Go and Python projects.">
+    <meta property="og:image" content="assets/images/brown.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Brownstyl | AI &amp; Backend Developer">
+    <meta name="twitter:description" content="Portfolio of Gabriel Odeh Onyedikachi — aspiring AI and backend engineer building Go and Python projects.">
+    <meta name="theme-color" content="#101316">
+    <script>
+        (function () {
+            var theme = "dark";
+            try {
+                theme = localStorage.getItem("theme") ||
+                    (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+            } catch (error) {
+                /* localStorage may be unavailable */
+            }
+            document.documentElement.setAttribute("data-theme", theme);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute("content", theme === "light" ? "#f6f9f8" : "#101316");
+        })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23101316'/><text x='50' y='69' font-family='Arial,sans-serif' font-size='58' font-weight='bold' fill='%2372d5b0' text-anchor='middle'>B</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Gabriel Odeh Onyedikachi",
+            "alternateName": "BrownStyl",
+            "jobTitle": "Aspiring AI & Backend Engineer",
+            "email": "gabbyjessie44@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "NG"
+            },
+            "alumniOf": [
+                {
+                    "@type": "EducationalOrganization",
+                    "name": "Gracefield Regent Academy"
+                },
+                {
+                    "@type": "EducationalOrganization",
+                    "name": "CPS Ngwo Uno"
+                }
+            ],
+            "knowsAbout": [
+                "Go",
+                "Python",
+                "PostgreSQL",
+                "MySQL",
+                "HTML",
+                "CSS",
+                "Linux",
+                "Git",
+                "Flask",
+                "uv",
+                "ruff",
+                "GenAI SDK"
+            ],
+            "sameAs": [
+                "https://github.com/brownstyl",
+                "https://www.linkedin.com/in/brownstyl"
+            ]
+        }
+    </script>
 </head>
 <body>
-    <header><span class="logo">Brownstyl.</span>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+        <a class="logo" href="#home">Brownstyl.</a>
+        <div class="header-right">
+            <nav id="primary-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
     </header>
 
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-    <main>
+    <main id="main">
         
         <section id="home">
             <div class="hero-content">
-                <p>Hello, I'm </p> 
-                <h1>Gabriel Odeh Onyedikachi</h1>
-                <h2>Aspiring AI & Backend Engineer</h2>
-                <p>
+                <p class="eyebrow">Hello, I'm</p>
+                <h1>Gabriel Odeh <br> Onyedikachi</h1>
+                <h2>Aspiring AI &amp; Backend Engineer</h2>
+                <p class="hero-lead">
                     I build Go and Python applications and explore practical AI solutions, with a growing focus
                     on backend engineering and intelligent systems.
                 </p>
-                <a href="#projects">View My Projects</a>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View My Projects</a>
+                    <!-- Drop your CV at assets/cv/Gabriel-Odeh-CV.pdf -->
+                    <a class="btn btn-outline" href="assets/cv/Gabriel-Odeh-CV.pdf" download>Download CV</a>
+                </div>
+
+                <dl class="hero-facts">
+                    <div>
+                        <dt>Focus</dt>
+                        <dd>Backend &amp; AI</dd>
+                    </div>
+                    <div>
+                        <dt>Core stack</dt>
+                        <dd>Go · Python</dd>
+                    </div>
+                    <div>
+                        <dt>Projects</dt>
+                        <dd>6 built</dd>
+                    </div>
+                </dl>
             </div>
 
             <div class="hero-image">
-                <img src="assets/images/brown.jpg" alt="professional pic">
+                <img src="assets/images/brown.jpg" alt="Portrait of Gabriel Odeh Onyedikachi" fetchpriority="high" decoding="async">
+                <div class="photo-badge"><span class="status-dot" aria-hidden="true"></span> Open to opportunities</div>
             </div>
 
         </section>
 
         <section id="about">
+            <p class="section-label">01 — About</p>
             <h2>About Me</h2>
-            <p>I'm a software developer based in Nigeria, building my path toward backend development and AI engineering.</p>
+            <p>I'm Gabriel Odeh Onyedikachi, a software developer based in Nigeria, focused on backend engineering and practical AI. I came into software through hands-on repair work — fridges, air conditioners, phones, and gadgets — where diagnosing the fault before touching anything is the whole job. I bring that same approach to code.</p>
+            <p class="about-secondary">I build with Go and Python, currently study at Learn2Earn, and I'm open to junior backend/AI roles, internships, and collaborations.</p>
             <ul>
-                <li>I enjoy solving problems, understanding how systems work, and building practical software that can solve real-world needs.</li>
-                <li>Working on Python, backend development and AI integration. </li>
-                <li>Exploring intelligent automation and local AI systems</li>
-                <li>Focused on learning by building real projects</li>
-                <li>Open to junior developer opportunities, internships and collaborations</li>
-
+                <li><strong>Backend first.</strong> Go services, Python tooling, PostgreSQL and MySQL.</li>
+                <li><strong>Systems mindset.</strong> Repair work taught me to isolate, test, fix, and verify.</li>
+                <li><strong>Currently learning.</strong> JavaScript, TypeScript, React, Vue, Django, and FastAPI.</li>
+                <li><strong>Team experience.</strong> Founder and lead of SMS-Query; contributor on Campus Flow.</li>
             </ul>
-               
         </section>
 
         <section id="skills">
-                <h2>Technical Skills</h2>
-                <strong>Programming Language</strong>
-                <ul>
-                    <li>Python</li>
-                    <li>Go</li>
-                </ul>
+            <p class="section-label">02 — Skills</p>
+            <h2>Technical Skills</h2>
 
-                <strong>Web Technologies</strong>
-                <ul>
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                </ul>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li><i class="devicon-go-plain colored" aria-hidden="true"></i>Go</li>
+                        <li><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</li>
+                    </ul>
+                </div>
 
-                <strong>Database</strong>
-                <ul>
-                    <li>MySQL</li>
-                    <li>PostgreSQL</li>
-                </ul>
+                <div class="skill-group">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML5</li>
+                        <li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS3</li>
+                    </ul>
+                </div>
 
-                <strong>Developer Tool</strong>
-                <ul>
-                    <li>Git</li>
-                    <li>GitHub</li>
-                    <li>VS Code</li>
-                    <li>Linux</li>
-                </ul>
+                <div class="skill-group">
+                    <h3>Databases</h3>
+                    <ul>
+                        <li><i class="devicon-mysql-plain colored" aria-hidden="true"></i>MySQL</li>
+                        <li><i class="devicon-postgresql-plain colored" aria-hidden="true"></i>PostgreSQL</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools &amp; Workflow</h3>
+                    <ul>
+                        <li><i class="devicon-git-plain colored" aria-hidden="true"></i>Git</li>
+                        <li>
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                            GitHub
+                        </li>
+                        <li><i class="devicon-linux-plain colored" aria-hidden="true"></i>Linux</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Backend Frameworks</h3>
+                    <ul>
+                        <li>
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M10 2v7.31"></path>
+                                <path d="M14 9.3V1.99"></path>
+                                <path d="M8.5 2h7"></path>
+                                <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                                <path d="M5.58 16.5h12.85"></path>
+                            </svg>
+                            Flask
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Python Tooling</h3>
+                    <ul>
+                        <li>
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m7.5 4.27 9 5.15"></path>
+                                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
+                                <path d="m3.3 7 8.7 5 8.7-5"></path>
+                                <path d="M12 22V12"></path>
+                            </svg>
+                            uv
+                        </li>
+                        <li>
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+                            </svg>
+                            ruff
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>AI &amp; SDKs</h3>
+                    <ul>
+                        <li>
+                            <svg class="stack-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                                <path d="M20 3v4"></path>
+                                <path d="M22 5h-4"></path>
+                                <path d="M4 17v2"></path>
+                                <path d="M5 18H3"></path>
+                            </svg>
+                            GenAI SDK
+                        </li>
+                    </ul>
+                </div>
+
+                <p class="skills-heading">Currently learning</p>
+
+                <div class="skill-group is-learning">
+                    <h3>Python Web Frameworks</h3>
+                    <ul>
+                        <li><i class="devicon-django-plain colored" aria-hidden="true"></i>Django</li>
+                        <li><i class="devicon-fastapi-plain colored" aria-hidden="true"></i>FastAPI</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group is-learning">
+                    <h3>Frontend Languages</h3>
+                    <ul>
+                        <li><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</li>
+                        <li><i class="devicon-typescript-plain colored" aria-hidden="true"></i>TypeScript</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group is-learning">
+                    <h3>Frontend Libraries/Frameworks</h3>
+                    <ul>
+                        <li><i class="devicon-react-original colored" aria-hidden="true"></i>React</li>
+                        <li><i class="devicon-vuejs-plain colored" aria-hidden="true"></i>Vue</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <p class="section-label">03 — Experience &amp; Education</p>
+            <h2>Experience &amp; Education</h2>
+            <p class="section-intro">Work, study, and the teams I've been part of.</p>
+
+            <div class="resume-grid">
+                <div class="resume-column">
+                    <h3 class="resume-heading">Work &amp; Leadership</h3>
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <span class="timeline-meta">Repair work · Nigeria</span>
+                            <h4>Fridge &amp; AC Repair Technician</h4>
+                            <p>Diagnosed and repaired refrigerators and air-conditioning units.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <span class="timeline-meta">Repair work · Nigeria</span>
+                            <h4>Phone &amp; Gadget Repair Technician</h4>
+                            <p>Diagnosed and repaired phones and consumer gadgets.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <span class="timeline-meta">Founder &amp; Team Lead</span>
+                            <h4>Offline AI (SMS Query)</h4>
+                            <p>Initiated the project and led development with one contributing developer.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <span class="timeline-meta">Contributor · Group project</span>
+                            <h4>Campus Flow</h4>
+                            <p>Contributed to a Python CLI ticket manager built for campus technical support.</p>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="resume-column">
+                    <h3 class="resume-heading">Education</h3>
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <span class="timeline-meta">October 2025 – Present</span>
+                            <h4>Learn2Earn</h4>
+                            <p>Currently enrolled.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <span class="timeline-meta">Graduated 2023</span>
+                            <h4>Gracefield Regent Academy</h4>
+                            <p>Otukpo, Benue State — secondary education.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <span class="timeline-meta">Graduated 2017</span>
+                            <h4>CPS Ngwo Uno</h4>
+                            <p>9th Mile, Enugu State — primary education.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <section id="projects">
-                <h4>Projects Across The Stacks</h4>
-            <article>
-                <h4>Offline_Ai (sms-Query)</h4>
-                <p>SMS-Query is an AI-powered question-answering service that works over SMS</p>
-                <p>built for people in Nigeria without reliable internet or smartphone access.</p>
-                <p>A Go gateway receives incoming messages from the telecom provider (Africa's Talking) </p>
-                <p>webhooks and sends replies back to users. A Python engine processes each query and </p>
-                <p>generates answers through an AI API. The two services are decoupled, </p>
-                <p>the Python engine never needs to know who sent a request, which makes each part easier to test and change.</p>
-                <p>An admin dashboard (HTML, CSS, JavaScript) lets the team trace live queries and find what broke. I lead a team of four and work across the whole stack.</p>
-                <i>python, go, postgres, html/css</i> 
-                 <br>
-                <a href="https://github.com/brownstyl/offline_ai">view repo</a>
+            <p class="section-label">04 — Projects</p>
+            <h2>Projects</h2>
+            <p class="section-intro">Backend systems, AI experiments, and command-line tools.</p>
 
+            <article data-index="01">
+                <h3>Offline AI (SMS Query)</h3>
+                <p>SMS Query is an AI-powered question-answering service that works over SMS, built for people in Nigeria without reliable internet or smartphone access.</p>
+                <p>A Go gateway receives incoming messages from the telecom provider's (Africa's Talking) webhooks and sends replies back to users. A Python engine processes each query and generates answers through an AI API. The two services are decoupled, so the Python engine never needs to know who sent a request — each part is easier to test and change.</p>
+                <p>An admin dashboard (HTML, CSS, JavaScript) lets the team trace live queries. I initiated the project and lead development with one contributing developer.</p>
+                <p class="stack"><strong>Role</strong> Founder &amp; team lead</p>
+                <p class="stack"><strong>Stack</strong> Go · Python · PostgreSQL · HTML/CSS/JavaScript</p>
+                <div class="project-actions">
+                    <a href="https://github.com/brownstyl/offline_ai" target="_blank" rel="noopener" aria-label="View the Offline AI project on GitHub">GitHub</a>
+                    <span class="live-status">Live demo — in progress</span>
+                </div>
             </article>
 
-            <article>
-                <h4>ASCII Art</h4>
-                <p> is a Go command-line program that converts plain text strings into large, stylized graphic banners using standard printable ASCII characters.</p>
-                <p>By mapping input characters to predefined multi-line font templates (<code>standard</code>, <code>shadow</code>, and <code>thinkertoy</code>), it renders clean, terminal-ready typography.</p>
-                <p>It validates input text, handles newlines, and formats the output for easy display in command-line interfaces.</p> 
-                <a href="https://github.com/brownstyl/ascii-art">view repo</a>
-            </article>
-                
-            <article>
-                <h4>Go-Reloaded</h4>
-                <p>
-                    go-reloaded is a Go-based command-line text sanitizer and formatter built by Gabriel Odeh Onyedikachi.<br>
-                    It reads raw text from sample.txt, processes it through main.go and the engine package, and outputs the cleaned text to result.txt.<br>
-                    The tool executes inline commands to transform word casing and convert hexadecimal or binary numbers into decimal values.<br>
-                    It also fixes grammar and formatting by correcting punctuation spacing and adjusting articles like "a" to "an" before vowels.
-                </p>
-                <a href="https://github/brownstyl/go-reloaded">view repo</a>
+            <article data-index="02">
+                <h3>Association Logs</h3>
+                <p>A web application for recording and managing association logs — keeping membership and activity records organised in one place. Currently in active development.</p>
+                <p class="stack"><strong>Stack</strong> In development — see repository</p>
+                <div class="project-actions">
+                    <a href="https://github.com/brownstyl/association_logs" target="_blank" rel="noopener" aria-label="View Association Logs on GitHub">GitHub</a>
+                    <span class="live-status">Live demo — in progress</span>
+                </div>
             </article>
 
-            <article>
-                <h4>Campus Flow</h4>
+            <article data-index="03">
+                <h3>Grievance</h3>
+                <p>A grievance reporting system for capturing complaints and tracking them through to resolution. Currently in active development.</p>
+                <p class="stack"><strong>Stack</strong> In development — see repository</p>
+                <div class="project-actions">
+                    <a href="https://github.com/brownstyl/grievance" target="_blank" rel="noopener" aria-label="View Grievance on GitHub">GitHub</a>
+                    <span class="live-status">Live demo — in progress</span>
+                </div>
+            </article>
 
+            <article data-index="04">
+                <h3>Campus Flow</h3>
                 <p><strong>CampusFlow</strong> is a Python command-line ticket manager built for campus technical support using only the standard library.</p>
                 <p>It stores and validates support tickets in a local <code>tickets.json</code> file, automatically calculating priority levels based on urgency and affected users.</p>
                 <p>Users can create, assign, search, filter, and transition tickets through an interactive terminal menu while generating real-time status reports.</p>
-                <a href="https://github.com/beze-123/campusflow">Campus_Flow</a>
+                <p class="stack"><strong>Role</strong> Contributor · Group project</p>
+                <p class="stack"><strong>Stack</strong> Python · JSON</p>
+                <div class="project-actions">
+                    <a href="https://github.com/beze-123/campusflow" target="_blank" rel="noopener" aria-label="View Campus Flow on GitHub">GitHub</a>
+                    <span class="live-status">CLI — run locally</span>
+                </div>
             </article>
-                
+
+            <article data-index="05">
+                <h3>ASCII Art</h3>
+                <p>ASCII Art is a Go command-line program that converts plain text strings into large, stylized graphic banners using standard printable ASCII characters.</p>
+                <p>By mapping input characters to predefined multi-line font templates (<code>standard</code>, <code>shadow</code>, and <code>thinkertoy</code>), it renders clean, terminal-ready typography.</p>
+                <p>It validates input text, handles newlines, and formats the output for easy display in command-line interfaces.</p>
+                <p class="stack"><strong>Stack</strong> Go</p>
+                <div class="project-actions">
+                    <a href="https://github.com/brownstyl/ascii-art" target="_blank" rel="noopener" aria-label="View the ASCII Art project on GitHub">GitHub</a>
+                    <span class="live-status">CLI — run locally</span>
+                </div>
+            </article>
+
+            <article data-index="06">
+                <h3>Go-Reloaded</h3>
+                <p>Go-Reloaded is a Go-based command-line text sanitizer and formatter.</p>
+                <p>It reads raw text from <code>sample.txt</code>, processes it through <code>main.go</code> and the engine package, and outputs the cleaned text to <code>result.txt</code>.</p>
+                <p>The tool executes inline commands to transform word casing and convert hexadecimal or binary numbers into decimal values. It also fixes grammar and formatting by correcting punctuation spacing and adjusting articles like "a" to "an" before vowels.</p>
+                <p class="stack"><strong>Stack</strong> Go</p>
+                <div class="project-actions">
+                    <a href="https://github.com/brownstyl/go-reloaded" target="_blank" rel="noopener" aria-label="View Go-Reloaded on GitHub">GitHub</a>
+                    <span class="live-status">CLI — run locally</span>
+                </div>
+            </article>
         </section>
 
         <section id="contact">
-                <h2>Contact Me</h2>
-                <a href="mailto:gabbyjessie44@gmail.com">Email Me</a>
-                <a href="https://github.com/brownstyl">GitHub</a>
-                <a href="https.linkedin.com/in/brownstyl">Linkedin</a>
+            <p class="section-label">05 — Contact</p>
+            <h2>Contact Me</h2>
+            <p class="section-intro">Have a project, role, or idea worth building? I'd love to hear from you.</p>
+
+            <a href="mailto:gabbyjessie44@gmail.com">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                Email Me
+            </a>
+            <a href="https://github.com/brownstyl" target="_blank" rel="noopener">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/brownstyl" target="_blank" rel="noopener">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect width="4" height="12" x="2" y="9"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                LinkedIn
+            </a>
+            <a href="assets/cv/Gabriel-Odeh-CV.pdf" download>
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <path d="M14 2v6h6"></path>
+                    <path d="M9 15h6"></path>
+                </svg>
+                Download CV
+            </a>
+
+            <p class="contact-note">Based in Nigeria · Open to remote roles and collaborations</p>
         </section>
 
     </main>
 
     <footer>
-       &copy;2026 Brownstyl. All rights reserved
+        <p>&copy; 2026 Brownstyl. All rights reserved.</p>
+        <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
 
-        
+    <button class="to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5"></path>
+            <path d="m5 12 7-7 7 7"></path>
+        </svg>
+    </button>
+
+    <script src="js/main.js" defer></script>
+
 </body>
 </html>
